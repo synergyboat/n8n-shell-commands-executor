@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-shell-commands-executor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Execute shell commands on self-hosted n8n instances with pre-configured templates",
   "license": "MIT",
   "homepage": "https://github.com/synergyboat/n8n-shell-commands-executor#readme",
