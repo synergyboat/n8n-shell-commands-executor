@@ -1,0 +1,26 @@
+# Source files
+nodes/**/*.ts
+!nodes/**/*.node.ts
+nodes/**/*.json
+!nodes/**/package.json
+
+# Build tools
+tsconfig.json
+eslint.config.mjs
+.prettierrc.js
+
+# Development
+.vscode/
+.github/
+node_modules/
+*.log
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# Development files
+*.tmp
+*.bak
+*.swp
